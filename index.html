@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>....</title>
+    <link rel="stylesheet" href="stlye.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans+Thai:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Condiment&display=swap" rel="stylesheet">
+</head>
+<body>
+    <img src="ปิด.png" class="img1" id="img1">
+   <div class="box">
+    <button onclick="swap()" id="button" class="button">กดเพื่อเปิด</button>
+   </div>
+
+   <div class="box2" id="box2">
+    <img src="man u.png" class="img3" id="img3">
+    <h1 class="h1" id="h1">Happy Birthday</h1>
+    <p class="text" id="text">ขอให้มีความสุขมากๆ สมหวังในทุกเรื่อง ขอให้เป็น14ที่ดี ขอให้แมนยยูชนะบ่อยๆ ขอให้สุขภาพร่างกายแข็งแรง ขอให้มีเข้ามาเงินเยอะๆแบ่งกูด้วย ขอให้ชีวิตราบรื่นปัญหาคลี่คลายทั้งหมดและก็อะไรดีคิดไม่ออกละก็น่าจะแค่นี้แหละ</p>
+   </div>
+   <script>
+    function swap() {
+        document.getElementById("box2").style.display = "block";
+        document.getElementById("img1").style.display = "none";
+        document.getElementById("button").style.display = "none";
+        document.getElementById("box2").style.animation = "boomb 0.3s linear forwards";
+    }
+   </script>
+</body>
+</html>
